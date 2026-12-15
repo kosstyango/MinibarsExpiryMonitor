@@ -1,13 +1,17 @@
 Hotel Minibar Expiry Monitor
+
 A lightweight business process automation solution developed to monitor product expiration dates in hotel minibars.
 
 Business Problem
+
 Hotel reception staff need to regularly check minibar inventory to prevent expired products from being offered to guests. Manual monitoring is time-consuming and prone to human error.
 
 Solution
+
 The application automatically scans inventory data stored in Google Sheets and sends daily email alerts when products are approaching their expiration dates or have already expired.
 
 Features
+
 Automated daily inventory monitoring
 Google Sheets integration
 Support for multiple date formats
