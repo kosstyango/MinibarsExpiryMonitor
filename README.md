@@ -13,21 +13,37 @@ The application automatically scans inventory data stored in Google Sheets and s
 Features
 
 Automated daily inventory monitoring
+
 Google Sheets integration
+
 Support for multiple date formats
+
 Configurable expiration warning threshold
+
 Expired product detection
+
 Automated email notifications
+
 Execution logging
+
 Technology Stack
+
 JavaScript (ES6+)
+
 Google Apps Script
+
 Google Sheets
+
 Google MailApp
+
 Time-driven triggers
+
 Business Value
+
 Reduced manual workload
+
 Improved inventory monitoring
+
 Reduced risk of expired products being offered to guests
 
 Timely notification of hotel staff
