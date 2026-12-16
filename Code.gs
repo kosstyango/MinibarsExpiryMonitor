@@ -41,7 +41,10 @@ function checkMinibarExpiration() {
   Logger.log("Найдено позиций: " + expiringItems.length);
   if (expiringItems.length > 0) {
     Logger.log(expiringItems.join("\n"));
+
     const email = PropertiesService.getScriptProperties().getProperty("RECIPIENT_EMAIL");
+    if (!email) { throw new Error("RECIPIENT_EMAIL is not configured"); }
+
     const subject = `⚠️ Мини-бар: истекает срок годности (${expiringItems.length} поз.)`;
     const body = "Добрый день, рецепция!\n\nСписок напитков в мини-барах, у которых срок годности меньше 30 дней или уже истёк:\n\n" + expiringItems.join("") + 
       "\n\nИди и поменяй их сейчас же, а затем исправь даты в таблице Минибары Срок годности.\nКС";
