@@ -1,8 +1,9 @@
 function checkMinibarExpiration() {
   
   const ss = SpreadsheetApp.getActiveSpreadsheet();
-  const sheet = ss.getSheetByName(CONFIG.SHEET_NAME);
-    if (!sheet) {throw new Error("Inventory sheet not found");}
+  const sheetName = PropertiesService.getScriptProperties().getProperty("SHEET_NAME");
+  const sheet = ss.getSheetByName(sheetName);
+    if (!sheet) { throw new Error("Inventory sheet not found: " + sheetName);}
   const data = sheet.getDataRange().getValues();
   
   const today = new Date();
