@@ -9,6 +9,7 @@ function checkMinibarExpiration() {
   const today = new Date();
   today.setHours(0, 0, 0, 0);
   const warningDays = PropertiesService.getScriptProperties().getProperty("WARNING_DAYS");
+    if (!warningDays) { throw new Error("Parametr WARNING_DAYS not found);}
   let expiringItems = [];
   const maxRow = Math.min(21, data.length - 1);
   
