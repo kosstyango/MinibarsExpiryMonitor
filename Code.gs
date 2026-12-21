@@ -1,6 +1,10 @@
 // Spreadsheet column indexes (zero-based)
 const FIRST_PRODUCT_COLUMN = 2;
 const LAST_PRODUCT_COLUMN = 11;
+
+// Columns I and J contain Georgian wines with production
+// dates instead of expiration dates.
+// Excluded until the shelf life is officially confirmed.
 const SKIPPED_COLUMNS = [8, 9];
 
 function checkMinibarExpiration() {
