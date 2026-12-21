@@ -1,3 +1,8 @@
+// Spreadsheet column indexes (zero-based)
+const FIRST_PRODUCT_COLUMN = 2;
+const LAST_PRODUCT_COLUMN = 11;
+const SKIPPED_COLUMNS = [8, 9];
+
 function checkMinibarExpiration() {
   
   const ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -18,9 +23,8 @@ function checkMinibarExpiration() {
     const roomNumber = row.at(1);
     if (!roomNumber) continue;
 
-    for (let c = 2; c <= 11; c++) {
-      if (c === 8 || c === 9) continue;
-
+for (let c = FIRST_PRODUCT_COLUMN; c <= LAST_PRODUCT_COLUMN; c++) {
+  if (SKIPPED_COLUMNS.includes(c)) continue;
       const drinkName = data.at(0).at(c);
       const cellValue = row.at(c);
       const expDate = parseSmartDate(cellValue);
